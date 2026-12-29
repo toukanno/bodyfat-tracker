@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する体脂肪管理アプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/bodyfat-tracker/
+
+## ライセンス
+
+[MIT License](LICENSE)
